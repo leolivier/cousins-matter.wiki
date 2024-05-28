@@ -1,26 +1,6 @@
 # Welcome to the cousins-matter wiki!
 You will find the documentation about the application below
 
-* [Easiest way to run Cousins Matter: Docker](#easiest-way-to-run-cousins-matter-docker)
-  * [The first time only](#the-first-time-only)
-* [Install from the sources](#install-from-the-sources)
-* [Run it from sources](#run-it-from-sources)
-  * [IMPORTANT](#important)
-* [Settings](#settings)
-  * [Security](#security)
-  * [General Customization](#general-customization)
-  * [Log levels](#log-levels)
-  * [Network setup](#network-setup)
-  * [Internationalization](#internationalization)
-  * [Email properties](#email-properties)
-* [Upgrade](#upgrade)
-  * [Docker](#docker)
-  * [From source](#from-source)
-* [Other possible actions](#other-possible-actions)
-  * [Translate to a new language](#translate-to-a-new-language)
-  * [Complete reset of the database](#complete-reset-of-the-database)
-  * [Build docker image from the sources](#build-docker-image-from-the-sources)
-
 ## Easiest way to run Cousins Matter: Docker
 
 * Create the appropriate directories and cd
