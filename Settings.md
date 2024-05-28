@@ -1,12 +1,19 @@
-The settings of Cousins Matter can be managed using an .env file in the main directory of the application.
+The settings of Cousins Matter can be managed using an `.env` file in the main directory of the application.
+
+If you are working from the sources, copy the `.env.example` file to `.env` otherwise download it from github like this:
+```shell
+curl https://raw.githubusercontent.com/leolivier/cousins-matter/main/.env.example -o .env
+```
+then edit `.env` to set the properties according to your context.
+
 Many settings are available to customize the site:
 
 ## Security
-* SECRET_KEY: A secret key that protects your site. Must be outrageously complex!
-* MAX_REGISTRATION_AGE: Maximum validity duration for invitation tokens, default is 2MB
+* SECRET_KEY: A secret key that protects your site. Must be outrageously complex and kept secret!
+* MAX_REGISTRATION_AGE: Maximum validity duration in seconds for invitation tokens, default is 2 days (2*24*3600)
 
 ## General Customization
-* SITE_NAME: The name of the site, default is 'Cousins Matter!
+* SITE_NAME: The name of the site, default is 'Cousins Matter!'.
 * SITE_DOMAIN: The domain of the site, e.g. myfamily.com, no default.
 * BIRTHDAY_DAYS: Number of days in the future to display birthdays, default is 50
 * HOME_TITLE: The title of your home page.
