@@ -117,7 +117,7 @@ Run `./clean_database.sh`
 > __WARNING!__ To be used only in dev mode, this totally flushes the local database!
 > __WARNING!__ don't use this with a Docker install!
 
-# Build docker image from the sources
+### Build docker image from the sources
   ```
   docker build -t cousins-matter .
   ```
