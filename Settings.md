@@ -15,6 +15,7 @@ Many settings are available to customize the site:
 ## General Customization
 * SITE_NAME: The name of the site, default is 'Cousins Matter!'.
 * SITE_DOMAIN: The domain of the site, e.g. myfamily.com, no default.
+* SITE_FOOTER: The optional footer of the site, e.g. "the social network of the Simpsons family"
 * BIRTHDAY_DAYS: Number of days in the future to display birthdays, default is 50
 * HOME_TITLE: The title of your home page.
 * HOME_CONTENT_UNSIGNED: The content of the home page displayed to unsigned users. Can contain html tags, but only one line.
