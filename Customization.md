@@ -24,7 +24,7 @@ These pages can be customized through the standard "Edit Page" feature described
 **WARNING**: Don't change the URL of this page! The pattern if this URL is /pages/<language-code>/about/privacy-policy . If you modify this pattern, the privacy policies won't be accessible anymore!
 
 ## Custom footer
-See [Settings](settings)
+See [Settings](settings#general-customization)
 
 ## Home Page
-See [Settings](settings)
+See [Settings](settings#general-customization)
