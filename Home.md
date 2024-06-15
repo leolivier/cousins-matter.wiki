@@ -11,7 +11,7 @@ On these pages, you'll find all the documentation related to the application.
   ```
   curl https://raw.githubusercontent.com/leolivier/cousins-matter/main/.env.example -o .env
   ```
-  then edit `.env` to set the properties according to your context, see the [Settings](../settings) page.
+  then edit `.env` to set the properties according to your context, see the [Settings](wiki/settings) page.
 
 * Run the docker image
   ```
