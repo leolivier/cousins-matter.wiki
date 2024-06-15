@@ -17,6 +17,7 @@ When creating a page, a form opens and you have to fill a few fields.
 * Content: this is the content of the page. It can be edited with the rich editor
 * A check box named "Authorize comments" is shown but not used at the moment
 
+IMPORTANT: At the moment, the only way to remove a page is to use the django admin view (<your site url>/admin)
 
 ## Privacy management
 Static pages (one per language) describing the privacy policy of the site are loaded in the database at the first application startup.
