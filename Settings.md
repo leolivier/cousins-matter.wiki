@@ -22,6 +22,7 @@ Many settings are available to customize the site:
 * HOME_CONTENT_SIGNED: The content of the home displayed to users who have signed in. Can contain html tags, but only one line.
 * HOME_LOGO: Home page logo, the image file must be located in the media/public folder e.g. '/media/public/cousinsmatter.jpg'.
 * SITE_COPYRIGHT: Your site copyright, e.g. 'Copyright © 2024 Cousins Matter'.
+* SITE_FOOTER: Your site footer, e.g. "the social network of the Simpsons family"
 * PDF_SIZE: PDF page size for the printed directory. 'A4' or 'letter' size
 * DEFAULT_GALLERY_PAGE_SIZE: number of photos per gallery page (changeable on screen), default is 25
 * MAX_PHOTO_FILE_SIZE: Max size of each photo, default is 5MB
