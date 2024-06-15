@@ -52,7 +52,7 @@ On these pages, you'll find all the documentation related to the application.
   > __It's better to do that in a pip env or a conda specific environment__
 
 * Update your settings:
-  Copy `.env.example`to `.env` and edit `.env` to set the properties according to your needs, see the [Settings](../settings) page.
+  Copy `.env.example`to `.env` and edit `.env` to set the properties according to your needs, see the [Settings](wiki/settings) page.
 * Create your database
   ```
   python manage.py migrate
