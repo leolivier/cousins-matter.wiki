@@ -1,0 +1,30 @@
+# Customization of your site
+
+## Settings
+See [Settings](/settings) for the customization through changing settings
+
+## Creating pages
+Admin can create or update static pages using the "Edit Page" feature in the navigation bar. Only admins can access this feature!
+When creating a page, a form opens and you have to fill a few fields.
+* URL: this field will be used afterwards to show the page. ALL URLs MUST START WITH /pages/.
+  Then, there are different categories:
+  * "About" pages including privacy policy described below must start with /pages/<language-code>/about/<page-slug>. They are displayed on the right side of the nav bar under a question mark sign.
+  * "Static" pages are pages that starts with '/pages/publish/'. They can have 2 subforms: 
+    * /pages/publish/<page-slug>: the title of these pages is shown directly in the navbar
+    * /pages/publish/<menu-name>/<page-slug>: These are dropdown menu the name of which is "menu-name" (shown in the navbar) and the title of each page is shown in the dropdown list
+  * Any other URL, as long as it starts with /pages/ can be included in other pages as a link but won't be accessible through the menu bar.
+* Title: this is the string which is shown in the menus
+* Content: this is the content of the page. It can be edited with the rich editor
+* A check box named "Authorize comments" is shown but not used at the moment
+
+
+## Privacy management
+Static pages (one per language) describing the privacy policy of the site are loaded in the database at the first application startup.
+These pages can be customized through the standard "Edit Page" feature described above.
+**WARNING**: Don't change the URL of this page! The pattern if this URL is /pages/<language-code>/about/privacy-policy . If you modify this pattern, the privacy policies won't be accessible anymore!
+
+## Custom footer
+See [Settings](#settings)
+
+## Home Page
+See [Settings](#settings)
