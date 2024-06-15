@@ -1,7 +1,7 @@
 # Customization of your site
 
 ## Settings
-See [Settings](../settings) for the customization through changing settings
+See [Settings](wiki/settings) for the customization through changing settings
 
 ## Creating pages
 Admin can create or update static pages using the "Edit Page" feature in the navigation bar. Only admins can access this feature!
@@ -24,7 +24,7 @@ These pages can be customized through the standard "Edit Page" feature described
 **WARNING**: Don't change the URL of this page! The pattern if this URL is /pages/<language-code>/about/privacy-policy . If you modify this pattern, the privacy policies won't be accessible anymore!
 
 ## Custom footer
-See [Settings](../settings)
+See [Settings](wiki/settings)
 
 ## Home Page
-See [Settings](../settings)
+See [Settings](wiki/settings)
