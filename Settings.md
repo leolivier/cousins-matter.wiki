@@ -17,10 +17,7 @@ Many settings are available to customize the site:
 * SITE_DOMAIN: The domain of the site, e.g. myfamily.com, no default.
 * SITE_FOOTER: The optional footer of the site, e.g. "the social network of the Simpsons family"
 * BIRTHDAY_DAYS: Number of days in the future to display birthdays, default is 50
-* HOME_TITLE: The title of your home page.
-* HOME_CONTENT_UNSIGNED: The content of the home page displayed to unsigned users. Can contain html tags, but only one line.
-* HOME_CONTENT_SIGNED: The content of the home displayed to users who have signed in. Can contain html tags, but only one line.
-* HOME_LOGO: Home page logo, the image file must be located in the media/public folder e.g. '/media/public/cousinsmatter.jpg'.
+* INCLUDE_BIRTHDAYS_IN_HOMEPAGE: Should the birthdays be included in the home page for authenticated members? Default is True
 * SITE_COPYRIGHT: Your site copyright, e.g. 'Copyright © 2024 Cousins Matter'.
 * SITE_FOOTER: Your site footer, e.g. "the social network of the Simpsons family"
 * PDF_SIZE: PDF page size for the printed directory. 'A4' or 'letter' size
