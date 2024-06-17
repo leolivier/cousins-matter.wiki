@@ -8,7 +8,7 @@ Admin can create or update static pages using the "Edit Page" feature in the nav
 When creating a page, a form opens and you have to fill a few fields.
 * URL: this field will be used afterwards to show the page. ALL URLs MUST START WITH /pages/.
   Then, there are different categories:
-  * "About" pages including privacy policy described below must start with /pages/<language-code>/about/<page-slug>. They are displayed on the right side of the nav bar under a question mark sign.
+  * "About" pages including privacy policy described below must start with /pages/\<language-code\>/about/<page-slug>. They are displayed on the right side of the nav bar under a question mark sign.
   * "Static" pages are pages that starts with '/pages/publish/'. They can have 2 subforms: 
     * /pages/publish/<page-slug>: the title of these pages is shown directly in the navbar
     * /pages/publish/<menu-name>/<page-slug>: These are dropdown menu the name of which is "menu-name" (shown in the navbar) and the title of each page is shown in the dropdown list
