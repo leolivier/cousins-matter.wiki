@@ -13,6 +13,7 @@ When creating a page, a form opens and you have to fill a few fields.
   * "Static" pages are pages that starts with '/pages/publish/'. They can have 2 subforms: 
     * /pages/publish/\<page-slug\>: the title of these pages is shown directly in the navbar
     * /pages/publish/\<menu-name\>/\<page-slug\>: These are dropdown menu the name of which is "menu-name" (shown in the navbar) and the title of each page is shown in the dropdown list
+  * Message pages, with an URL starting with '/pages/message/', see [Showing an admin message on all pages](#showing-an-admin-message-on-all-pages)
   * Any other URL, as long as it starts with /pages/ can be included in other pages as a link but won't be accessible through the menu bar.
 * Title: this is the string which is shown in the menus
 * Content: this is the content of the page. It can be edited with the rich editor
@@ -33,7 +34,11 @@ See [General Customization](settings#general-customization) in [Settings](settin
 Your site needs two different home pages: 
 * The first one for non authenticated people where you can explain the purpose of your site without giving too much details and nothing private.
 * The second one is the page for your members once they are logged in.
-
 You can edit those 2 pages directly from the default home page or from the page list.
 
 **CAUTION**: Don't change the URLs of these pages otherwise it won't work!!!
+
+## Showing an admin message on all pages
+Administrators can create special pages with an URL starting with '/pages/message/'. The title of this page is used only in the page list of the "edit pages" menu. The content of these pages is shown as a notification at the top of each page and can be closed but will reappear on ech new page as long as the page exists in the database.
+You can create either on page with URL '/pages/message/' or any number of pages all starting with with '/pages/message/' and each page will be shown as a specific notification.
+
