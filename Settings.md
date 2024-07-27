@@ -33,7 +33,26 @@ Many settings are available to customize the site:
 * CM_LOG_LEVEL: Log level for cousins matter, default is DEBUG
 
 ## Network setup
-* ALLOWED_HOSTS: Comma separated list of hosts. The default is '127.0.0.1, localhost'. You MUST set ALLOWED_HOSTS for production!
+* ALLOWED_HOSTS: Comma separated list of hosts. The default is '127.0.0.1, localhost'. You __MUST__ set ALLOWED_HOSTS for production and it has contains your full site url and sometimes the site general IP eg:
+
+  `ALLOWED_HOSTS=127.0.0.1,localhost,my.cousins-matter.com,165.157.221.171`
+
+* CORS_ALLOWED_ORIGINS = Comma separated list of hosts. Default is empty. 
+
+  __WARNING!__
+  If your log shows errors like 
+
+  `2024-07-26 15:12:45,312 WARNING  Invalid line: CORS_ALLOWED_ORIGINS = [ "https://my.cousins-matter.com" ]`
+
+  you should set `CORS_ALLOWED_ORIGINS=[<your full domain>](https://my.cousins-matter.com)` in .env, 
+
+  __Don't use the python syntax shown in the  error!__. 
+
+  If you have multiple hosts, provide them separated with commas, eg  
+
+  `CORS_ALLOWED_ORIGINS=https://my.cousins-matter.com,https://my.cousins-matter.org`
+
+  For information the `CSRF_TRUSTED8ORIGINS` is set to the value of `CORS_ALLOWED_ORIGINS`
 
 ## Internationalization
 * LANGUAGE_CODE: E.g. 'fr' or 'fr-CA'. Default is 'en-US'.
