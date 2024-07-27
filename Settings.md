@@ -42,7 +42,7 @@ Many settings are available to customize the site:
   __WARNING!__
   If your log shows errors like 
 
-  `2024-07-26 15:12:45,312 WARNING  Invalid line: CORS_ALLOWED_ORIGINS = [ "https://my.cousins-matter.com" ]`
+  `Forbidden (Origin checking failed - https://my.cousins-matter.com/ does not match any trusted origins.): /members/login/`
 
   you should set `CORS_ALLOWED_ORIGINS=[<your full domain>](https://my.cousins-matter.com)` in .env, 
 
