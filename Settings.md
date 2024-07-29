@@ -16,6 +16,7 @@ Many settings are available to customize the site:
 * `SITE_NAME`: The name of the site, default is 'Cousins Matter!'.
 * `SITE_DOMAIN`: The domain of the site, e.g. myfamily.com, no default.
 * `SITE_FOOTER`: The optional footer of the site, e.g. "the social network of the Simpsons family"
+* `SITE_LOGO`: The optional relative URL of your site logo (in the upper left corner). Must have a 4:1 ratio. **MUST BE STORED IN** the media/public folder of your site and thus, **the URL must start with '/media/public'** (e.g. SITE_LOGO='/media/public/my-own-logo.jpg')
 * `BIRTHDAY_DAYS`: Number of days in the future to display birthdays, default is 50
 * `INCLUDE_BIRTHDAYS_IN_HOMEPAGE`: Should the birthdays be included in the home page for authenticated members? Default is True
 * `SITE_COPYRIGHT`: Your site copyright, e.g. 'Copyright © 2024 Cousins Matter'.
