@@ -43,4 +43,30 @@ Administrators can create special pages with an URL starting with '/pages/messag
 You can create either on page with URL '/pages/message/' or any number of pages all starting with with '/pages/message/' and each page will be shown as a specific notification.
 
 ## Themes
-In progress
+To create your own theme, you must apply new values to Bulma variables in the file named media/public/theme.css (this file is mounted in the docker images if you use Docker).
+The customization must have the following format:
+```css
+:root {
+  --bulma-xxx: value;
+  --bulma-yyy: value;
+  --bulma-zzz: value;
+}
+```
+
+e.g.
+
+```css
+:root {
+  --bulma-body-font-size: 16px;
+  --bulma-primary-h: 155deg !important;
+  --bulma-primary-s: 80% !important;
+  --bulma-primary-l: 37% !important;
+}
+```
+will change the global font size of the site and change the primary color (defined in terms of HSL (Hue, Saturation, and Lightness). 
+(You can try the HSL colors on https://hslpicker.com/)
+
+You can also change this variables at the component scope but then, it's not a real theme anymore, see details on [Bulma CSS Variables](https://bulma.io/documentation/features/css-variables/) and [Customizing Bulma with CSS variables](https://bulma.io/documentation/customize/with-css-variables/)
+
+For knowing all the possible CSS Variables defined by Bulma, look at the [Bulma CSS File](https://cdn.jsdelivr.net/npm/bulma@1.0.1/css/bulma.css) and test them in your browser to see the effect.
+
