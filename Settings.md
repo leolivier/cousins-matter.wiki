@@ -1,5 +1,7 @@
 The settings of Cousins Matter can be managed using an `.env` file in the main directory of the application.
 
+If you used the docker-start.sh script to install cousins-matter, an example .env file has been downloaded for you automatically.
+
 If you are working from the sources, copy the `.env.example` file to `.env` otherwise download it from github like this:
 ```shell
 curl https://raw.githubusercontent.com/leolivier/cousins-matter/main/.env.example -o .env
@@ -13,19 +15,25 @@ Many settings are available to customize the site:
 * `MAX_REGISTRATION_AGE`: Maximum validity duration in seconds for invitation tokens, default is 2 days (2*24*3600)
 
 ## General Customization
+### Site
 * `SITE_NAME`: The name of the site, default is 'Cousins Matter!'.
 * `SITE_DOMAIN`: The domain of the site, e.g. myfamily.com, no default.
 * `SITE_FOOTER`: The optional footer of the site, e.g. "the social network of the Simpsons family"
 * `SITE_LOGO`: The optional relative URL of your site logo (in the upper left corner). Must have a 4:1 ratio. **MUST BE STORED IN** the media/public folder of your site and thus, **the URL must start with '/media/public'** (e.g. SITE_LOGO='/media/public/my-own-logo.jpg')
-* `BIRTHDAY_DAYS`: Number of days in the future to display birthdays, default is 50
-* `INCLUDE_BIRTHDAYS_IN_HOMEPAGE`: Should the birthdays be included in the home page for authenticated members? Default is True
 * `SITE_COPYRIGHT`: Your site copyright, e.g. 'Copyright © 2024 Cousins Matter'.
 * `SITE_FOOTER`: Your site footer, e.g. "the social network of the Simpsons family"
+### Members
+* `ALLOW_MEMBERS_TO_CREATE_MEMBERS`: Default is True. To forbid members to create and manage other members, set to False and only admins will be able to do it
+* `ALLOW_MEMBERS_TO_INVITE_MEMBERS`: Default is True. To forbid members to invite other members to join the site, set to False and only admins will be able to do it
+* `BIRTHDAY_DAYS`: Number of days in the future to display birthdays, default is 50
+* `INCLUDE_BIRTHDAYS_IN_HOMEPAGE`: Should the birthdays be included in the home page for authenticated members? Default is True
 * `PDF_SIZE`: PDF page size for the printed directory. 'A4' or 'letter' size
+* `MAX_CSV_FILE_SIZE`: Maximum size of CSV import file, default is 2MB
+### Galleries
 * `DEFAULT_GALLERY_PAGE_SIZE`: number of photos per gallery page (changeable on screen), default is 25
 * `MAX_PHOTO_FILE_SIZE`: Max size of each photo, default is 5MB
 * `MAX_GALLERY_BULK_UPLOAD_SIZE`: Maximum size of galleries zip bulk upload file, default is 20MB
-* `MAX_CSV_FILE_SIZE`: Maximum size of CSV import file, default is 2MB
+### Messages
 * `MESSAGE_MAX_SIZE`: Forum message field size (take into account that it could contain one photo), default is 1MB
 * `MESSAGE_COMMENTS_MAX_SIZE`: Comments field size, default is 1000
 
