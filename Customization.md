@@ -42,3 +42,5 @@ You can edit those 2 pages directly from the default home page or from the page 
 Administrators can create special pages with an URL starting with '/pages/message/'. The title of this page is used only in the page list of the "edit pages" menu. The content of these pages is shown as a notification at the top of each page and can be closed but will reappear on ech new page as long as the page exists in the database.
 You can create either on page with URL '/pages/message/' or any number of pages all starting with with '/pages/message/' and each page will be shown as a specific notification.
 
+## Themes
+In progress
