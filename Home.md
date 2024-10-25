@@ -3,28 +3,28 @@ On these pages, you'll find all the documentation related to the application.
 
 ## The easiest way to run Cousins Matter: Docker
 
-This was tested on Linux and Windows+WSL2 with Ubuntu or Debian + Docker Desktop installed. (The install script were not tested on MacOS but should work with very few changes)
+This has been tested on Linux and Windows+WSL2 with Ubuntu or Debian + Docker Desktop installed. (The install script has not yet been tested on MacOS, but should work with very few changes)
 
 * Install cousins-matter:
 
-  The command below will install cousins-matter **in the current directory**, then ask you some information for creating the superuser (aka the administrator of the site)
+  The following command will install cousins-matter **in the current directory**, then prompt you for some information to create the superuser (aka the site administrator)
 
   ![GitHub Release](https://img.shields.io/github/v/release/leolivier/cousins-matter?style=for-the-badge&label=replace%20%3Crelease%3E%20below%20by%3A&labelColor=%23f00&color=%23ffff)
    ```shell
    curl https://raw.githubusercontent.com/leolivier/cousins-matter/refs/tags/<release>/scripts/docker-install.sh | bash
    ```
-   Then edit the generated `.env` file and adapt it according to your needs (see the [Settings](wiki/settings) page).
+   Then edit the generated `.env` file to suit your needs (see the [Settings](wiki/settings) page).
 * Run cousins-matter:
   ```shell
   $ ./scripts/docker-start.sh
   ```
-  You can get a description of the different script options with `docker-start.sh -h`. Specifically, the '-p port' option allows the application to listen on a port other than the predefined port 8000.
+  You can get a description of the different script options with `docker-start.sh -h`. In particular, the '-p port' option allows the application to listen on a port other than the default port 8000.
 
-  The first time, go to http://127.0.0.1:8000/members/profile, login with the superuser account you just created, and complete your profile
+  __The first time__, go to http://127.0.0.1:8000/members/profile, log in with the superuser account you just created, and fill out your profile
 
   **And you're done!**
 
-## Install from the sources
+## Install from source
 * Clone the git repo:
   ```
   git clone https://github.com/mariocesar/cousins-matter.git
@@ -33,22 +33,22 @@ This was tested on Linux and Windows+WSL2 with Ubuntu or Debian + Docker Desktop
    ```
    cd cousins-matter
   ```	
-* Install dependencies:
+* Install the dependencies:
   ```
   pip install -r requirements.txt
   ```
 
-  > __It's better to do that in a pip env or a conda specific environment__
+  > __It is better to do this in a pip env or a conda specific environment__.
 
 * Update your settings:
-  Copy `.env.example`to `.env` and edit `.env` to set the properties according to your needs, see the [Settings](wiki/settings) page.
+  Copy `.env.example` to `.env` and edit `.env` to set the properties according to your needs, see the [Settings](wiki/settings) page.
 * Create your database
   ```
   python manage.py migrate
   ```
-* To have the chat working, you'll need to install redis open source (see [install redis](https://redis.io/docs/latest/operate/oss_and_stack/install/install-redis/)) then start it with the default configuration (just run `redis-server`)
+* To get the chat working, you'll need to install redis open source (see [install redis](https://redis.io/docs/latest/operate/oss_and_stack/install/install-redis/)) and then run it with the default configuration (just run `redis-server`)
 
-## Run it from sources
+## Run it from source
 * In test/devt mode: 
   ```
   python manage.py runserver
@@ -57,20 +57,21 @@ This was tested on Linux and Windows+WSL2 with Ubuntu or Debian + Docker Desktop
   ```
   daphne -b 0.0.0.0 -p 8000 cousinsmatter.asgi:application
   ```
-* Then, **only the 1rst time**:
+* Then, **only the first time**:
   * Create a superuser:
   ```
   python manage.py createsuperuser
   ```
   and answer the questions, then
   * Go to http://127.0.0.1:8000/members/profile
-  * Login with the superuser account you just created
-  * Complete your profile
+  * Log in with the superuser account you just created
+  * Fill out your profile
   * You're good to go!
 ### IMPORTANT
-For real production use and a good management of static and media files, you will need to put a reverse proxy in front of the server. It is generally much simpler to use docker for that as everything is pre-installed in the container (see above).
-If you want to run from the sources without Docker, instead of running `daphne`, download [lighttpd](https://www.lighttpd.net/), and run `manual-start.sh`
- from the project directory. __WARNING: At the time of writing this, there is an issue on the socket creation, preventing the solution to work, see issue #53
+For real production use and good management of static and media files, you will need to put a reverse proxy in front of the server. It is generally much easier to use Docker for this as everything comes preinstalled in the container (see above).
+If you want to run from source without Docker, instead of running `daphne`, download [lighttpd](https://www.lighttpd.net/), and run `./scripts/manual-start.sh` from the project directory. 
+
+__WARNING:__ At the time of writing, there is an issue with socket creation, that prevents this solution from working, see issue #53. Since the Docker solution is preferred, there is currently no rush to fix this bug, but feel free to do so and open a PR ;)
 
 
 ## Upgrade
