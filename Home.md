@@ -1,40 +1,27 @@
 # Welcome to the cousins-matter wiki!
 On these pages, you'll find all the documentation related to the application.
 
-## Easiest way to run Cousins Matter: Docker
+## The easiest way to run Cousins Matter: Docker
 
-### Easiest of the easiest on Linux or MacOS: use a predefined install script
-* Download the script and make it executable:
+This was tested on Linux and Windows+WSL2 with Ubuntu or Debian + Docker Desktop installed. (The install script were not tested on MacOS but should work with very few changes)
+
+* Install cousins-matter:
+
+  The command below will install cousins-matter **in the current directory**, then ask you some information for creating the superuser (aka the administrator of the site)
+
+  ![GitHub Release](https://img.shields.io/github/v/release/leolivier/cousins-matter?style=for-the-badge&label=replace%20%3Crelease%3E%20below%20by%3A&labelColor=%23f00&color=%23ffff)
    ```shell
-   $ curl https://raw.githubusercontent.com/leolivier/cousins-matter/main/scripts/docker-start.sh -o docker-start.sh
-   $ chmod a+x docker-start.sh
+   curl https://raw.githubusercontent.com/leolivier/cousins-matter/refs/tags/<release>/scripts/docker-install.sh | bash
    ```
-* Run it the simple way (this will install everything needed in ./cousins-matter):
+   Then edit the generated `.env` file and adapt it according to your needs.
+* Run cousins-matter:
   ```shell
-  $ docker-start.sh -d cousins-matter
+  $ ./scripts/docker-start.sh
   ```
-Then, go to http://127.0.0.1:8000/members/profile, login with the superuser account you just created, and complete your profile
-**And you're done!**
+  You can get a description of the different script options with `docker-start.sh -h`. Specifically, the '-p port' option allows the application to listen on a port other than the predefined port 8000.
 
-It will execute in order these steps:
-* If needed, create the ./cousins-matter directory. 
-* Otherwise, check that the directory does not contain unknown files to prevent any error in the install.
-* As normally, there is no .env file in the chosen directory, it will download the .env.example from github and rename it to .env
-* Then, it will invite the user to edit ./cousins-matter/.env, and it will exit. 
-After editing the .env file according to your needs, you will have to rerun the same command:
-  ```shell
-  $ docker-start.sh -d cousins-matter
-  ```
-The script will restart where it stopped and:
-* Create the media and data sub directories if needed.
-* Pull the image `ghcr.io/leolivier/cousins-matter:latest`.
-* Start the image with the proper mounted volumes, the right port and the right command.
-* And finally, run the command to create the superuser (which will ask you some questions about this superuser).
-
-You can get a description of the different script options with `docker-start.sh -h`.
-Specifically, the '-p port' option allows the application to listen on a port other than the predefined port 8000.
-
-_At the end of the process, it is recommended to move the docker-start.sh script in the cousins-matter directory._
+  Then, go to http://127.0.0.1:8000/members/profile, login with the superuser account you just created, and complete your profile
+  **And you're done!**
 
 ### The manual way
 * Create the appropriate directories and cd
