@@ -20,7 +20,8 @@ This was tested on Linux and Windows+WSL2 with Ubuntu or Debian + Docker Desktop
   ```
   You can get a description of the different script options with `docker-start.sh -h`. Specifically, the '-p port' option allows the application to listen on a port other than the predefined port 8000.
 
-  Then, go to http://127.0.0.1:8000/members/profile, login with the superuser account you just created, and complete your profile
+  The first time, go to http://127.0.0.1:8000/members/profile, login with the superuser account you just created, and complete your profile
+
   **And you're done!**
 
 ### The manual way
