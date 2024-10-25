@@ -13,7 +13,7 @@ This was tested on Linux and Windows+WSL2 with Ubuntu or Debian + Docker Desktop
    ```shell
    curl https://raw.githubusercontent.com/leolivier/cousins-matter/refs/tags/<release>/scripts/docker-install.sh | bash
    ```
-   Then edit the generated `.env` file and adapt it according to your needs.
+   Then edit the generated `.env` file and adapt it according to your needs (see the [Settings](wiki/settings) page).
 * Run cousins-matter:
   ```shell
   $ ./scripts/docker-start.sh
@@ -23,39 +23,6 @@ This was tested on Linux and Windows+WSL2 with Ubuntu or Debian + Docker Desktop
   The first time, go to http://127.0.0.1:8000/members/profile, login with the superuser account you just created, and complete your profile
 
   **And you're done!**
-
-### The manual way
-* Create the appropriate directories and cd
-    ```shell
-    mkdir -p cousins-matter cousins-matter/data cousins-matter/media && cd cousins-matter
-    ```
-* Setup your .env configuration
-  ```
-  curl https://raw.githubusercontent.com/leolivier/cousins-matter/main/.env.example -o .env
-  ```
-  then edit `.env` to set the properties according to your context, see the [Settings](wiki/settings) page.
-
-* Run the docker image
-  ```
-  docker run --name cousins-matter -p 8000:8000 -d -v ./data:/app/data -v ./.env:/app/.env -v ./media:/app/media ghcr.io/leolivier/cousins-matter
-  ```
-  Notes:
-  1. If you are running on an arm64 platform, don't forget to add the platform option (`--platform linux/arm64`)
-  2. Mounted volumes are as follows:
-  * `/app/data` must be mounted on a directory where the database will be stored
-  * `/app/.env` must be mounted on a file where the environment variables will be stored
-  * `/app/media` must be mounted on a directory where the media files will be stored
-     
-### The first time only
-  * Create a superuser:
-  ```
-  docker exec -it cousins-matter python manage.py createsuperuser
-  ```
-  and answer the questions, then
-  * Go to http://127.0.0.1:8000/members/profile
-  * Login with the superuser account you just created
-  * Complete your profile
-  * **You're good to go!**
 
 ## Install from the sources
 * Clone the git repo:
