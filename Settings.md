@@ -11,6 +11,9 @@ There are many settings available to customize the technical part of your site..
 
 Also, don't forget to check out [Customization](https://github.com/leolivier/cousins-matter/wiki/Customization) to customize the look and feel of your site.
 
+**WARNING**: If the container is already running, the update of the settings in .env is currently not taken into account until you restart it. 
+To do that, it is very simple, just run the following command (in the site directory): `docker compose restart`
+
 ## Security
 * `SECRET_KEY`: A secret key that protects your site. Must be outrageously complex and kept secret!
 
