@@ -34,11 +34,16 @@ Your site needs two different front (aka home) pages:
 * The second is the page for your members once they are logged in.
 You can edit these 2 pages directly from the default homepage or from the list of pages in the menu.
 
+The URL of these pages is built like this: /{language code}/home/authenticated and /{language code}/home/unauthenticated.
+
+Predefined versions of these two pages are loaded in the database at first load. 
+If the language code in the .env doesn't correspond to any of the preloaded pages, the en-US version is displayed.
+
 **CAUTION**: Do not change the URLs of these pages or it won't work!!!
 
 ## Show an admin message on all pages
-Administrators can create special pages with a URL starting with '/pages/message/'. The title of this page will only be used in the page list of the "Edit pages" menu. The content of these pages is displayed as a notification at the top of each page and can be closed but will reappear on each new page as long as the page exists in the database.
-You can create either one page with URL '/pages/message/' or any number of pages all starting with with '/pages/message/' and each page will be displayed as a specific notification.
+Administrators can create special pages with a URL starting with '/admin-message/'. The title of this page will only be used in the page list of the "Edit pages" menu. The content of these pages is displayed as a notification at the top of each page and can be closed but will reappear on each new page as long as the page exists in the database.
+You can create either one page with URL '/admin-message/' or any number of pages all starting with '/admin-message/' and each page will be displayed as a specific notification.
 
 ## Themes
 To create your own theme, you need to apply new values to Bulma variables in the file named media/public/theme.css (this file is mounted in the docker images if you use Docker).
