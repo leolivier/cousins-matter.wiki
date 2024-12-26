@@ -6,15 +6,15 @@ See [Settings](settings) for customization by changing the settings.
 ## Creating pages
 Admin can create or update static pages using the "Edit Page" feature in the navigation bar. Only Admins have access to this feature!
 When creating a page, a form opens and you have to fill some fields.
-* URL: This field will be used to display the page. __ALL URLs MUST START WITH /pages/__.
+* URL: This field will be used to display the page..
   Then, there are different categories:
-  * "About" pages including the privacy policy described below, must start with /pages/\<language-code\>/about/\<page-slug\>. They are displayed on the right side of the nav bar under a question mark icon.
-  * "Home" pages are pages that start with '/pages/\<language-code\>/home/. See [Home Page](#home-page) below
-  * "Static" pages are pages that start with '/pages/publish/'. They can have 2 subforms: 
-    * /pages/publish/\<page-slug\>: the title of these pages is displayed directly in the navbar.
-    * /pages/publish/\<menu-name\>/\<page-slug\>: These are drop-down menus whose the name is "menu-name" (displayedin the navbar) and the title of each page is displayed in the drop-down list.
-  * Message pages, with a URL starting with '/pages/message/', see [Showing an admin message on all pages](#showing-an-admin-message-on-all-pages)
-  * Any other URL, as long as it starts with /pages/ can be included as a link in other pages but won't be accessible from the menu bar.
+  * "About" pages including the privacy policy described below, must start with /\<language-code\>/about/\<page-slug\>. They are displayed on the right side of the nav bar under a question mark icon.
+  * "Home" pages are pages that start with '/\<language-code\>/home/. See [Home Page](#home-page) below
+  * "Static" pages are pages that start with '/publish/'. They can have 2 subforms: 
+    * /publish/\<page-slug\>: the title of these pages is displayed directly in the navbar.
+    * /publish/\<menu-name\>/\<page-slug\>: These are drop-down menus whose the name is "menu-name" (displayed in the navbar) and the title of each page is displayed in the drop-down list.
+  * Message pages, with a URL starting with '/admin-message/', see [Showing an admin message on all pages](#showing-an-admin-message-on-all-pages)
+  * Any other URL can be included as a link in other pages but won't be accessible from the menu bar.
 * Title: this is the string that will be displayed in the menus.
 * Content: this is the content of the page. It can be edited using the rich editor.
 * A checkbox called "Authorize comments" is shown but not used at the moment.
@@ -23,7 +23,7 @@ When creating a page, a form opens and you have to fill some fields.
 Static pages (one per language) describing the site's privacy policy are loaded into the database during application installation.
 These pages can be customized using the standard "Edit Page" feature described above.
 
-**WARNING**: Don't change the URL of this page! The pattern for this URL is /pages/\<language-code\>/about/privacy-policy . If you change this pattern, the associated privacy policy won't be accessible anymore!
+**WARNING**: Don't change the URL of this page! The pattern for this URL is /\<language-code\>/about/privacy-policy . If you change this pattern, the associated privacy policy won't be accessible anymore!
 
 ## Custom footer
 See [General Customization](settings#general-customization) in [Settings](settings)
