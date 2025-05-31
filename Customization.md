@@ -11,7 +11,7 @@ When creating a page, a form opens and you have to fill some fields.
 * URL: This field will be used to display the page..
   Then, there are different categories:
   * "About" pages including the privacy policy described below, must start with /\<language-code\>/about/\<page-slug\>. They are displayed on the right side of the nav bar under a question mark icon.
-  * "Home" pages are pages that start with '/\<language-code\>/home/. See [Home Page](#home-page) below
+  * "Home" pages are pages that start with '/\<language-code\>/home/. See [Front or Home Page](#front-or-home-pages) below
   * "Static" pages are pages that start with '/publish/'. They can have 2 subforms: 
     * /publish/\<page-slug\>: the title of these pages is displayed directly in the navbar.
     * /publish/\<menu-name\>/\<page-slug\>: These are drop-down menus whose the name is "menu-name" (displayed in the navbar) and the title of each page is displayed in the drop-down list.
@@ -28,7 +28,7 @@ These pages can be customized using the standard "Edit Page" feature described a
 **WARNING**: Don't change the URL of this page! The pattern for this URL is /\<language-code\>/about/privacy-policy . If you change this pattern, the associated privacy policy won't be accessible anymore!
 
 ## Custom footer
-See [General Customization](settings#general-customization) in [[Settings]]
+See [[Settings#general-customization]]
 
 ## Front (or Home) pages
 Your site needs two different front (aka home) pages: 
