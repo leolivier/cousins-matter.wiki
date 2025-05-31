@@ -21,7 +21,7 @@ To do that, it is very simple, just run the following command (in the site direc
 * `MAX_REGISTRATION_AGE`: Maximum validity in seconds for invitation tokens, default is 2 days (2*24*3600)
 
 ## Features Management
-Since version 0.9.0, you can manage the features that will be offered to members in the .env file.
+Since version 1.9.0, you can manage the features that will be offered to members in the .env file.
 
 To do so, modify the FEATURES_FLAGS variable based on the contents of the .env.example file and set the value of each feature to be ignored to false.
 
