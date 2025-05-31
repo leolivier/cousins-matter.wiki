@@ -15,7 +15,7 @@ When creating a page, a form opens and you have to fill some fields.
   * "Static" pages are pages that start with '/publish/'. They can have 2 subforms: 
     * /publish/\<page-slug\>: the title of these pages is displayed directly in the navbar.
     * /publish/\<menu-name\>/\<page-slug\>: These are drop-down menus whose the name is "menu-name" (displayed in the navbar) and the title of each page is displayed in the drop-down list.
-  * Message pages, with a URL starting with '/admin-message/', see [Showing an admin message on all pages](#showing-an-admin-message-on-all-pages)
+  * Message pages, with a URL starting with '/admin-message/', see [Showing an admin message on all pages](#show-an-admin-message-on-all-pages)
   * Any other URL can be included as a link in other pages but won't be accessible from the menu bar.
 * Title: this is the string that will be displayed in the menus.
 * Content: this is the content of the page. It can be edited using the rich editor.
