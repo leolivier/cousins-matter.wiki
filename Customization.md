@@ -2,6 +2,8 @@
 
 ## Settings
 See [Settings](settings) for customization by changing the settings.
+### Features management
+See [Features management](Settings#features-management)
 
 ## Creating pages
 Admin can create or update static pages using the "Edit Page" feature in the navigation bar. Only Admins have access to this feature!
