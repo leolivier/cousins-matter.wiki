@@ -20,6 +20,19 @@ To do that, it is very simple, just run the following command (in the site direc
   _(Again, if you used docker-install.sh, this has already been generated for you, don't overwrite it)_
 * `MAX_REGISTRATION_AGE`: Maximum validity in seconds for invitation tokens, default is 2 days (2*24*3600)
 
+# Features Management
+Since version 0.10.0, you can manage the features that will be offered to members in the .env file.
+
+To do so, modify the FEATURES_FLAGS variable based on the contents of the .env.example file and set the value of each feature to be ignored to false.
+
+The default value of FEATURES_FLAGS is:
+```
+FEATURES_FLAGS="show_birthdays_in_homepage=True;show_galleries=True;show_forums=True;show_chats=True;show_classified_ads=True;show_polls=True;show_event_planners=True;show_pages=True;show_treasures=True;show_privacy_policy=True;show_site_stats=True;show_import_members=True;show_export_members=True"`
+```
+**WARNINGS:**
+1. The variable INCLUDE_BIRTHDAYS_IN_HOMEPAGE has been replaced by the feature flag show_birthdays_in_homepage, as shown above.
+2. The FEATURES_FLAGS must stay on one line in the .env file. All flags are separated by semicolons. If you set this variable in your .env file and a flag is not present in the list, it is considered false.
+
 ## General Customization
 ### Site
 * `SITE_NAME`: The name of the site, default is 'Cousins Matter!'.
