@@ -28,7 +28,7 @@ These pages can be customized using the standard "Edit Page" feature described a
 **WARNING**: Don't change the URL of this page! The pattern for this URL is /\<language-code\>/about/privacy-policy . If you change this pattern, the associated privacy policy won't be accessible anymore!
 
 ## Custom footer
-See [General Customization](settings#general-customization) in [Settings](settings)
+See [General Customization](settings#general-customization) in [[Settings]]
 
 ## Front (or Home) pages
 Your site needs two different front (aka home) pages: 
