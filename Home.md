@@ -16,10 +16,8 @@ This has been tested on Linux and Windows+WSL2 with Ubuntu or Debian + Docker De
    Then edit the generated `.env` file to suit your needs (see the [Settings](wiki/settings) page).
 * Run cousins-matter:
   ```shell
-  $ ./scripts/docker-start.sh
+  $ docker compose up -d
   ```
-  You can get a description of the different script options with `docker-start.sh -h`. In particular, the '-p port' option allows the application to listen on a port other than the default port 8000.
-
   __The first time__, go to http://127.0.0.1:8000/members/profile, log in with the superuser account you just created, and fill out your profile
 
   **And you're done!**
@@ -48,6 +46,16 @@ This has been tested on Linux and Windows+WSL2 with Ubuntu or Debian + Docker De
   ```
 * To get the chat working, you'll need to install redis open source (see [install redis](https://redis.io/docs/latest/operate/oss_and_stack/install/install-redis/)) and then run it with the default configuration (just run `redis-server`)
 
+* In a terminal, to start the django cluster which will run the asynchronous tasks, run
+  ```
+  python manage.py qcluster
+  ```
+
+* Finally, in another terminal, run:
+  ```
+  python manage.py runserver
+  ```
+ 
 ## Run it from source
 * In test/devt mode: 
   ```
@@ -67,6 +75,7 @@ This has been tested on Linux and Windows+WSL2 with Ubuntu or Debian + Docker De
   * Log in with the superuser account you just created
   * Fill out your profile
   * You're good to go!
+
 ### IMPORTANT
 For real production use and good management of static and media files, you will need to put a reverse proxy in front of the server. It is generally much easier to use Docker for this as everything comes preinstalled in the container (see above).
 If you want to run from source without Docker, instead of running `daphne`, download [lighttpd](https://www.lighttpd.net/), and run `./scripts/manual-start.sh` from the project directory. 
@@ -78,8 +87,9 @@ __WARNING:__ At the time of writing, there is an issue with socket creation, tha
 ### Docker
 Pull the latest image and restart the container
 ```
-docker pull leolivier/cousins-matter
-docker restart cousins-matter
+cd cousins-matter
+docker compose pull
+docker compose up -d --force-recreate
 ```
 
 ### From source
@@ -102,12 +112,11 @@ python manage.py compilemessages
 ```
 which will compile the translations
 
-### Complete reset of the database
-Run `./clean_database.sh`
-> __WARNING!__ To be used only in dev mode, this totally flushes the local database!
-> __WARNING!__ don't use this with a Docker install!
-
 ### Build docker image from the sources
   ```
-  docker build -t cousins-matter .
+  docker build -t cousins-matter:local .
+  ```
+To start this image:
+  ```
+  COUSINS_MATTER_IMAGE=cousins-matter:local docker compose up -d --force-recreate
   ```
