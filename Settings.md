@@ -20,6 +20,22 @@ To do that, it is very simple, just run the following command (in the site direc
   _(Again, if you used docker-install.sh, this has already been generated for you, don't overwrite it)_
 * `MAX_REGISTRATION_AGE`: Maximum validity in seconds for invitation tokens, default is 2 days (2*24*3600)
 
+## Superuser
+Before running `docker compose up -d` the first time, provide the information to create the superuser (ie the admin account).
+* `ADMIN`: the superuser account name
+* `ADMIN_PASSWORD`: the superuser password
+* `ADMIN_EMAIL`: the superuser email
+* `ADMIN_FIRSTNAME`: the superuser first name
+* `ADMIN_LASTNAME`: the superuser last name
+
+**ALL THESE VARIABLES ARE MANDATORY TO CREATE THE SUPERUSER ACCOUNT**
+
+If you forgot to provide this information before starting `docker compose up -d`, you can still create it by running 
+```
+docker exec -it cousins-matter python manage.py createsuperuser
+```
+It will ask you the parameters interactively.
+
 ## Features Management
 Since version 1.9.0, you can manage the features that will be offered to members in the .env file.
 
