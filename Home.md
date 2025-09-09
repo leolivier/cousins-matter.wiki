@@ -7,13 +7,14 @@ This has been tested on Linux and Windows+WSL2 with Ubuntu or Debian + Docker De
 
 * Install cousins-matter:
 
-  The following command will install cousins-matter **in the current directory**, then prompt you for some information to create the superuser (aka the site administrator)
+  The following command will install cousins-matter **in the current directory**:
 
   ![GitHub Release](https://img.shields.io/github/v/release/leolivier/cousins-matter?style=for-the-badge&label=replace%20%3Crelease%3E%20below%20by%3A&labelColor=%23f00&color=%23ffff)
    ```shell
    curl https://raw.githubusercontent.com/leolivier/cousins-matter/refs/tags/<release>/scripts/docker-install.sh | bash
    ```
-   Then edit the generated `.env` file to suit your needs (see the [Settings](wiki/settings) page).
+   Then edit the generated `.env` file to suit your needs (see the [Settings](wiki/settings) page). In particular, don't forget to add the information to create the superuser.
+
 * Run cousins-matter:
   ```shell
   $ docker compose up -d
